@@ -1,0 +1,1 @@
+alert("Hola desde u archivo externo...");
